@@ -1,5 +1,10 @@
 # Pulseboard — AI-Powered User Dashboard (Proof of Concept)
 
+## Live demo
+
+https://upwork-demo-w534-mvp-mobile-web-das.vercel.app
+
+
 A working slice of an MVP admin panel: mock login → user directory → profile
 pages → one real AI feature (text summarization), in a fully responsive
 Next.js web app that reads credibly on both desktop and mobile.
